@@ -1,0 +1,38 @@
+MITALI CHINCHOLIKAR
+Computer Science Student
+First year | artificial intelligence and cybersecurity alongside the degree
+Pune, Maharashtra, India  |  chincholikarmitali@gmail.com
+============================================================================
+
+OBJECTIVE
+----------------------------------------------------------------------------
+First-year Computer Science student at Dnyan Prasad Global University.
+Studies computer science alongside artificial intelligence and
+cybersecurity, and works across eight languages, from C and C++ to
+JavaScript and Node.js. Runs events for her college club.
+
+EDUCATION
+----------------------------------------------------------------------------
+Dnyan Prasad Global University  (2026 - present)
+  B.Tech / B.Sc. Computer Science | School of Technology and Research
+    - First year, enrolled
+    - Artificial intelligence and machine learning from year two
+
+Cybersecurity  (2025 - present)
+  Certification course | Alongside the degree
+
+TECHNICAL SKILLS
+----------------------------------------------------------------------------
+Languages: Python, C, C++, Java, SQL
+Web: HTML, CSS, JavaScript, Node.js
+Tools: VS Code, Windows
+
+EXTRACURRICULAR ACTIVITIES
+----------------------------------------------------------------------------
+- Event manager, Swarang - her college club. Organises and runs club
+  events.
+- Badminton - plays competitively.
+- Tug of war - college team.
+
+============================================================================
+Pune, Maharashtra, India | chincholikarmitali@gmail.com
